@@ -149,7 +149,7 @@ zstyle ':vcs_info:git:*' actionformats " %F{4}${BRANCH_ICON} %b | %a%f%u%c"
 add-zsh-hook precmd vcs_info
 unset BRANCH_ICON
 
-PROMPT='%F{3}%n@%m%f %F{6}%~%f${vcs_info_msg_0_} %(?.%F{2}.%F{1})$PROMPT_ICON%f '
+PROMPT='${SSH_CONNECTION:+%F{3\}%n@%m%f }%F{6}%~%f${vcs_info_msg_0_} %(?.%F{2}.%F{1})$PROMPT_ICON%f '
 
 _prompt_newline() {
   [[ -n $_prompt_started ]] && print
