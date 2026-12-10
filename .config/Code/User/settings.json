@@ -61,7 +61,7 @@
   "workbench.editor.languageDetection": false,
   "workbench.editor.titleScrollbarVisibility": "visible",
   "workbench.editor.useModal": "off",
-  "workbench.iconTheme": "vscode-modern-icons",
+  "workbench.iconTheme": "vscode-modern-color-icons",
   "workbench.layoutControl.enabled": false,
   "workbench.list.horizontalScrolling": true,
   "workbench.modernUIFrostedGlass": false,
