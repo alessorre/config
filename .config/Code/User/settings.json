@@ -6,7 +6,7 @@
   "editor.bracketPairColorization.enabled": false,
   "editor.colorDecoratorsActivatedOn": "click",
   "editor.dragAndDrop": false,
-  "editor.fontFamily": "'JetBrainsMonoNL Nerd Font Mono', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontFamily": "'MartianMono Nerd Font', Menlo, Monaco, 'Courier New', monospace",
   "editor.hideCursorInOverviewRuler": true,
   "editor.lightbulb.enabled": "off",
   "editor.linkedEditing": true,
